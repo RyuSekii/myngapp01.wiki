@@ -1,1 +1,1 @@
-返回[Home](https://github.com/RyuSekii/myngapp01/wiki)
+返回[主页](https://github.com/RyuSekii/myngapp01/wiki)
