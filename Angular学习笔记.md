@@ -86,26 +86,29 @@ Vue.js中的常用指令
 
     ```
     <ANY*ngIf="布尔表达式">  
-    说明：如果布尔表达式为false，则当前元素从DOM树上删除  
     <ANY *ngIf="布尔表达式"; else ELSE块的编号>..</ANY>  
     <ng-template #ELSE块的编号>  
         <ANY>…</ANY>  
     </ng-template>  
     ```
 
+    >说明：如果布尔表达式为false，则当前元素从DOM树上删除  
+
 3. 样式绑定：`[ngStyle]`
 
     ```
     <ANY [ngStyle]="obj">  
-    说明：ngStyle绑定的值必须是一个对象，对象属性就是CSS样式名  
     ```
+
+    >说明：ngStyle绑定的值必须是一个对象，对象属性就是CSS样式名  
 
 4. 样式绑定：`[ngClass]`
 
     ```
     <ANY [ngClass]="obj">  
-    说明：ngClass绑定的值必须是一个对象，对象属性就是CSS的class名，属性值为true/false，true的话该class就出现；否则该class不出现。 
     ```
+
+    >说明：ngClass绑定的值必须是一个对象，对象属性就是CSS的class名，属性值为true/false，true的话该class就出现；否则该class不出现。
 
 5. 特殊的选择绑定
 
