@@ -1,6 +1,4 @@
-# Angular学习笔记  
-
-## 1. Angular组件
+# 1. Angular组件
 
 - Angular提供的创建组件的简化工具：  
     ng generate component 组件名  
@@ -15,9 +13,9 @@
     npx：第三方可执行文件的执行工具，Node Package Executor  
     npx可用于执行当前项目中node_modules/.bin目录下的可执行文件
 
-## 2. Angular核心概念之三：数据绑定
+# 2. Angular核心概念之三：数据绑定
 
-### 1. HTML绑定：`{{NG表达式}}`
+## 1. HTML绑定：`{{NG表达式}}`
 
 - 测试：NG表达式中可以执行哪些代码  
 - 算术运算？--可以  
@@ -28,7 +26,7 @@
 - 创建对象？--**不可以**，NG表达式中禁止出现new关键字  
 - JSON序列化？--**不可以**，NG表达式中JSON是undefined  
 
-### 2. 属性绑定：[]  
+## 2. 属性绑定：[]  
 
 Vue.js：`v-bind`或简写为`:`  
 
@@ -52,7 +50,7 @@ Vue.js：`v-bind`或简写为`:`
     <img [src]="'../assets/' + imgUrl">
     ```
 
-### 3. 事件绑定：`()`
+## 3. 事件绑定：`()`
 
 Vue.js：`v-on`或简写为`@`
 
@@ -62,7 +60,7 @@ Vue.js：`v-on`或简写为`@`
 
 **注意**：事件名用（）括起来，处理函数名必须用（）括起来  
 
-### 4. 指令绑定
+## 4. 指令绑定
 
 Vue.js中的常用指令  
 `v-on,v-bind,v-for,v-if,v-show,v-hide,v-text,v-html...`
@@ -140,4 +138,4 @@ Vue.js中的常用指令
     ],  
     ```
 
-### 5. 双向数据绑定  
+## 5. 双向数据绑定  
