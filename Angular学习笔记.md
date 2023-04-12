@@ -87,10 +87,10 @@
 
         ```
         <ANY [ngSwitch]="表达式">
-            <ANY*ngSwitchCase="值1"></ANY>  
+            <ANY *ngSwitchCase="值1"></ANY>  
             <ANY *ngSwitchCase="值2"></ANY>  
             ....  
-            <ANY*ngSwitchDefault></ANY>  
+            <ANY *ngSwitchDefault></ANY>  
         </ANY>  
         ```
 
